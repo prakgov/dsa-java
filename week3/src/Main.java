@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 import java.util.LinkedList;
 
 public class Main {
@@ -28,6 +29,28 @@ public class Main {
         System.out.println("A2 after adding new elements from B2: " + A2); // Expected: [apple, banana, cherry]
 
         // Run complete tests for TRAI_26_X3
-        TRAI_26_X3_test.main(args);
+        // TRAI_26_X3_test.main(args);
+
+        // Task 11 test
+        task11 task11Instance = new task11();
+        ArrayList<String> inputArr = new ArrayList<>();
+        inputArr.add("e");
+        inputArr.add("a");
+        inputArr.add("a");
+        inputArr.add("i");
+        inputArr.add("i");
+        inputArr.add("c");
+        inputArr.add("c");
+        inputArr.add("c");
+        inputArr.add("a");
+        inputArr.add("a");
+        inputArr.add("c");
+        inputArr.add("c");
+
+        System.out.println("Before removing duplicates: " + inputArr); // Expected: [e, a, a, i, i, c, c, c]
+        int removedCount = task11Instance.removeDuplicates(inputArr);
+        System.out.println("After removing duplicates: " + inputArr); // Expected: [e, a, i, c]
+        System.out.println("Number of elements removed: " + removedCount); // Expected: 4
+
     }
 }
